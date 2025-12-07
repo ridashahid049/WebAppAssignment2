@@ -1,0 +1,61 @@
+#hero-main{
+    background-color: green;
+    text-align: center;
+    padding: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#hero-heading{
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+#btn-1{
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    border: none;
+    border-radius: 20px;
+    padding: 15px;
+    cursor: pointer
+}
+#hero-image{
+    width: 400px;
+    margin: 0 auto;
+    border-radius: 6px;
+    display: block;
+    
+    
+}
+#hero-card{
+    background-color: black;
+    color: white;
+    margin: 40px auto;
+    padding: 20px;
+    width: 600px;
+    height: 250px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+}
+#card-image{
+    border-radius: 12px;
+    width: 300px;
+    height: 250px;
+}
+#card-text{
+    width: 250px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+#card-h2{
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+#btn-2{
+    margin-top: 15px;
+    padding: 20px;
+    background-color: white;
+    color: black;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+}
